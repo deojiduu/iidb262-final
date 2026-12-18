@@ -10,15 +10,12 @@
     <!-- 포스터 -->
     <main class="stage">
       <section class="poster" aria-label="Kieler Woche 2027 poster">
-        <h1 class="visually-hidden">Kieler Woche 2027</h1>
-
         <!-- 화살표 + 번호 -->
         <!-- 1440*900 데스크탑 -->
         <svg
           class="lines lines--d"
           viewBox="0 0 1440 900"
           preserveAspectRatio="none"
-          aria-hidden="true"
           focusable="false"
         >
           <!-- 그룹: 화살표 1~5 -->
@@ -120,7 +117,6 @@
           class="lines lines--t"
           viewBox="0 0 1024 768"
           preserveAspectRatio="none"
-          aria-hidden="true"
           focusable="false"
         >
           <!-- 그룹: 화살표 1~5 -->
@@ -222,7 +218,6 @@
           class="lines lines--m"
           viewBox="0 0 375 812"
           preserveAspectRatio="none"
-          aria-hidden="true"
           focusable="false"
         >
           <!-- 그룹: 화살표 1~5 -->
@@ -320,20 +315,12 @@
         </svg>
 
         <!-- 도형 1~6 (1번 박스만 변화) -->
-        <button
-          type="button"
-          class="shape shape--1 box1 v"
-          id="e37"
-          data-step="1"
-          aria-pressed="false"
-          aria-haspopup="false"
-          aria-label="Kieler Woche — read about the event"
-        >
+        <button type="button" class="shape shape--1 box1 v" id="e37">
           <span class="box1__front">
-            <span class="box1__title-line v" id="e38">KIELER</span>
-            <span class="box1__title-line v" id="e39">WOCHE</span>
+            <span class="box1-text v" id="e38">KIELER</span>
+            <span class="box1-text v" id="e39">WOCHE</span>
           </span>
-          <span class="box1__tri v" id="e40" aria-hidden="true"></span>
+          <span class="box1__tri v" id="e40"></span>
           <span class="box1__desc v" id="e41"
             >Kiel Week (Kieler Woche) is the world's largest sailing event and
             Northern Europe's biggest summer festival, held annually in June in
@@ -344,36 +331,13 @@
             designer Rejane Dal Bello)</span
           >
         </button>
-        <div
-          class="shape shape--2 v"
-          id="e42"
-          data-step="2"
-          aria-hidden="true"
-        ></div>
-        <div
-          class="shape shape--3 v"
-          id="e43"
-          data-step="3"
-          aria-hidden="true"
-        ></div>
-        <div
-          class="shape shape--4 v"
-          id="e44"
-          data-step="4"
-          aria-hidden="true"
-        ></div>
-        <div
-          class="shape shape--5 v"
-          id="e45"
-          data-step="5"
-          aria-hidden="true"
-        ></div>
-        <div
-          class="shape shape--6 v"
-          id="e46"
-          data-step="6"
-          aria-hidden="true"
-        ></div>
+
+        <!--그 외 2~6박스-->
+        <div class="shape shape--2 v" id="e42" data-step="2"></div>
+        <div class="shape shape--3 v" id="e43" data-step="3"></div>
+        <div class="shape shape--4 v" id="e44" data-step="4"></div>
+        <div class="shape shape--5 v" id="e45" data-step="5"></div>
+        <div class="shape shape--6 v" id="e46" data-step="6"></div>
 
         <!-- 도형 위 흰 글자: 날짜 · 2027 -->
         <span class="label v" id="e47">19.06.</span>
@@ -381,7 +345,7 @@
         <span class="label v" id="e49">2027</span>
 
         <!-- 큰 글자 조각들 -->
-        <p class="letters" aria-hidden="true">
+        <p class="letters">
           <span class="glyph v" id="e50"><span class="glyph__in">K</span></span>
           <span class="glyph v" id="e51"><span class="glyph__in">I</span></span>
           <span class="glyph v" id="e52"><span class="glyph__in">E</span></span>
@@ -400,38 +364,22 @@
         </p>
 
         <!-- 하단 브랜드 로고: .ai 하단 기준선에 한 줄로 정렬 -->
-        <footer class="brand-bar" aria-label="Partners">
-          <img
-            class="brand brand--stiftung"
-            src="img/logo-stiftung.png"
-            alt="Deutsche Fernsehlotterie Stiftung"
-          />
+        <footer class="brand-bar">
+          <img class="brand brand--stiftung" src="img/logo-stiftung.png" />
           <span class="brand-bar__center">
-            <img
-              class="brand brand--denza"
-              src="img/logo-mark.png"
-              alt="Denza"
-            />
-            <span class="brand-bar__rule" aria-hidden="true"></span>
-            <img
-              class="brand brand--weller"
-              src="img/logo-weller.png"
-              alt="Weller"
-            />
+            <img class="brand brand--denza" src="img/logo-mark.png" />
+            <span class="brand-bar__rule"></span>
+            <img class="brand brand--weller" src="img/logo-weller.png" />
           </span>
-          <img
-            class="brand brand--kiel"
-            src="img/logo-kiel.png"
-            alt="Kiel. Sailing City."
-          />
+          <img class="brand brand--kiel" src="img/logo-kiel.png" />
         </footer>
       </section>
     </main>
 
     <!-- 375 모바일 모달 화면 -->
-    <dialog class="sheet" id="about" aria-labelledby="about-title">
+    <dialog class="sheet" id="about">
       <form method="dialog" class="sheet__inner">
-        <p class="sheet__eyebrow">19.06.–27.06.2027</p>
+        <p class="sheet__date">19.06.–27.06.2027</p>
         <h2 class="sheet__title" id="about-title">Kieler Woche</h2>
         <p class="sheet__text">
           Kiel Week (Kieler Woche) is the world's largest sailing event and
@@ -442,7 +390,7 @@
           winning design for 2027 was created by London-based designer Rejane
           Dal Bello)
         </p>
-        <button class="sheet__close" value="close" autofocus>Close</button>
+        <button class="sheet__close">Close</button>
       </form>
     </dialog>
 
